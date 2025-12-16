@@ -1,3 +1,5 @@
+{% load static %}
+
 <!DOCTYPE HTML>
 <!--
 	Telephasic by HTML5 UP
@@ -9,7 +11,9 @@
 		<title>Telephasic by HTML5 UP</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="{% static 'css/main.css' %}" />
+		<link rel="stylesheet" href="{% static 'css/fontawesome-all.min.css' %}" />
+
 	</head>
 	<body class="no-sidebar is-preload">
 		<div id="page-wrapper">
@@ -42,9 +46,9 @@
 											<li><a href="#">Veroeros feugiat</a></li>
 										</ul>
 									</li>
-									<li><a href="left-sidebar.html">Left Sidebar</a></li>
-									<li class="break"><a href="right-sidebar.html">Right Sidebar</a></li>
-									<li><a href="no-sidebar.html">No Sidebar</a></li>
+									<li><a href="{% url 'tph:index' %}">Index</a></li>
+									<li class="break"><a href="{% url 'tph:right-sidebar' %}">Right Sidebar</a></li>
+									<li><a href="{% url 'tph:left-sidebar' %}">Left Sidebar</a></li>
 								</ul>
 							</nav>
 
@@ -62,7 +66,7 @@
 									<p>Lorem ipsum dolor sit amet consectetur et sed adipiscing elit
 									dolor neque semper.</p>
 								</header>
-								<a href="#" class="image featured"><img src="images/pic06.jpg" alt="" /></a>
+								<a href="#" class="image featured"><img src="{% static 'images/pic06.jpg' %}" alt="" /></a>
 								<p>Ut sed tortor luctus, gravida nibh eget, volutpat odio. Proin rhoncus, sapien
 								mollis luctus hendrerit, orci dui viverra metus, et cursus nulla mi sed elit. Vestibulum
 								condimentum, mauris a mattis vestibulum, urna mauris cursus lorem, eu fringilla lacus
@@ -85,7 +89,7 @@
 						<div class="row features">
 							<section class="col-4 col-12-narrower feature">
 								<div class="image-wrapper first">
-									<a href="#" class="image featured"><img src="images/pic03.jpg" alt="" /></a>
+									<a href="#" class="image featured"><img src="{% static 'images/pic03.jpg' %}" alt="" /></a>
 								</div>
 								<header>
 									<h3>Dolor sit consequat magna</h3>
@@ -98,7 +102,7 @@
 							</section>
 							<section class="col-4 col-12-narrower feature">
 								<div class="image-wrapper">
-									<a href="#" class="image featured"><img src="images/pic04.jpg" alt="" /></a>
+									<a href="#" class="image featured"><img src="{% static 'images/pic04.jpg' %}" alt="" /></a>
 								</div>
 								<header>
 									<h3>Dolor sit consequat magna</h3>
@@ -111,7 +115,7 @@
 							</section>
 							<section class="col-4 col-12-narrower feature">
 								<div class="image-wrapper">
-									<a href="#" class="image featured"><img src="images/pic05.jpg" alt="" /></a>
+									<a href="#" class="image featured"><img src="{% static 'images/pic05.jpg' %}" alt="" /></a>
 								</div>
 								<header>
 									<h3>Dolor sit consequat magna</h3>
@@ -182,12 +186,12 @@
 		</div>
 
 		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.dropotron.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+			<script src="{% static 'js/jquery.min.js' %}"></script>
+			<script src="{% static 'js/jquery.dropotron.min.js' %}"></script>
+			<script src="{% static 'js/browser.min.js' %}"></script>
+			<script src="{% static 'js/breakpoints.min.js' %}"></script>
+			<script src="{% static 'js/util.js' %}"></script>
+			<script src="{% static 'js/main.js' %}"></script>
 
 	</body>
 </html>

@@ -9,28 +9,15 @@ from bboard.models import Bb, Rubric
 
 
 def index(request):
-    # template = loader.get_template('index.html')
-    bbs = Bb.objects.all()
-    context = {'bbs': bbs}
-
-    # return HttpResponse(template.render(context, request))
-    return render(request, 'index.html', context)
+    return render(request, 'index.html')
 
 def left_sidebar(request):
-    bbs = Bb.objects.all()
-    context = {'bbs': bbs}
-
-    return render(request, 'left-sidebar.html', context)
+    return render(request, 'left-sidebar.html')
 
 def right_sidebar(request):
-    bbs = Bb.objects.all()
-    context = {'bbs': bbs}
 
-    return render(request, 'right-sidebar.html', context)
+    return render(request, 'right-sidebar.html')
 
 def no_sidebar(request):
-    bbs = Bb.objects.all()
-    context = {'bbs': bbs}
-
-    return render(request, 'no-sidebar.html', context)
+    return render(request, 'no-sidebar.html')
 
