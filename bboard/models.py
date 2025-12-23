@@ -55,3 +55,52 @@ class Bb(models.Model): #Таблица в базе данных (модель)
         verbose_name = 'Объявление',
         verbose_name_plural = 'Объявления',
         ordering = ['-published']
+
+
+class Human(models.Model):
+    name = models.CharField('Имя', max_length=50)
+    vallet_size = models.PositiveIntegerField('Размер кошелька', default=0)
+
+    def __str__(self):
+        return f'Человеки: {self.name}'
+
+    class Meta:
+        verbose_name = 'Человеки',
+        verbose_name_plural = 'Человеки',
+
+
+class Child(models.Model):
+    name = models.CharField('Имя', max_length=50)
+    parent = models.ForeignKey(Human, verbose_name='Родитель', on_delete=models.CASCADE)
+
+    def __str__(self):
+        return f'Дети: {self.name}'
+
+    class Meta:
+        verbose_name = 'Дети',
+        verbose_name_plural = 'Дети',
+
+
+class Kiosk(models.Model):
+    name = models.CharField('Имя', max_length=50)
+    location = models.CharField('Местоположения', max_length=100)
+    menu = models.ManyToManyField('IceCream', verbose_name='Мороженое')
+
+    def __str__(self):
+        return f'Киоск: {self.name}'
+
+    class Meta:
+        verbose_name = 'Киоск',
+        verbose_name_plural = 'Киоск',
+
+
+class IceCream(models.Model):
+    name = models.CharField('Имя', max_length=50)
+    location = models.ManyToManyField(Kiosk, verbose_name='Место продажи')
+
+    def __str__(self):
+        return f'Мороженое: {self.name}'
+
+    class Meta:
+        verbose_name = 'Мороженое',
+        verbose_name_plural = 'Мороженое',
