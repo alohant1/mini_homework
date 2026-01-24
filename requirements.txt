@@ -1,4 +1,4 @@
-asgiref==3.10.0
-Django==5.2.8
-sqlparse==0.5.3
-tzdata==2025.2
+asgiref==3.11.0
+Django==6.0.1
+sqlparse==0.5.5
+tzdata==2025.3
