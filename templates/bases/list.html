@@ -1,0 +1,20 @@
+{% load static %}
+<a href="#" class="image featured"><img src="{% static 'images/pic02.jpg' %}" alt="" /></a>
+{% for tp in tphs %}
+    <div>
+
+      <h2>
+          <a href="{% url 'tph:detail' tp.pk %}">
+            {{ tp.name }}
+          </a>
+      </h2>
+
+      <p>{{ tp.description }}</p>
+      {% if tp.is_complete %}
+            <p>Выполнено</p>
+      {% else %}
+            <p>Не выполнено</p>
+      {% endif %}
+        <hr> <hr>
+    </div>
+{% endfor %}

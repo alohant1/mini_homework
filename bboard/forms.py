@@ -1,7 +1,24 @@
 from django.forms import ModelForm
-from bboard.models import Bb
+from django.forms.models import modelformset_factory
+
+from bboard.models import Bb, Tasks
+
 
 class BbForm(ModelForm):
     class Meta:
         model = Bb
         fields = ('title', 'content', 'price', 'rubric')
+
+
+class TasksForm(ModelForm):
+    class Meta:
+        model = Tasks
+        fields = ('name', 'description', 'given_to', 'is_complete', 'deadline')
+
+
+TasksFormSet = modelformset_factory(
+    Tasks,
+    fields=('name', 'deadline'),
+    can_order=True,
+    can_delete=True,
+)
