@@ -6,12 +6,14 @@
 
 			<!-- Header -->
 				{% include 'bases/header.html' %}
-			<p>Формсет на лругих страницах</p>
+			<p>Формсет на других страницах</p>
+			<a href="{% url 'admin:index' %}">Админка</a>
 
 			<!-- Features 1 -->
 			<div class="container" id="main">
 
 					{% include 'bases/list.html' %}
+				<a href="{% url 'tph:add' %}">Создать задачу</a>
 
 			</div>
 			<!-- Promo -->

@@ -109,3 +109,13 @@ class TpDeleteView(DeleteView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         return context
+
+
+class CreateTask(CreateView):
+    template_name = 'add.html'
+    form_class = TasksForm
+    success_url = '/'
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        return context

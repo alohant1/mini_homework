@@ -5,15 +5,15 @@
 
     <h2>{{ tasks.name }}</h2>
     <p>{{ tasks.description }}</p>
-    <p>Выдано {{ tasks.given_to }}</p>
+    <p>Выдано: &nbsp;  {{ tasks.given_to }}</p>
 
       {% if tasks.is_complete %}
-            <p>Статус: Выполнено</p>
+            <p>Статус:&nbsp;   Выполнено</p>
       {% else %}
-            <p>Статус: Не выполнено</p>
+            <p>Статус:  &nbsp; Не выполнено</p>
       {% endif %}
-    <p>Опубликовано {{ tasks.published }}</p>
-    <p>Дедлайн {{ tasks.deadline }}</p>
+    <p>Опубликовано: &nbsp;  {{ tasks.published }}</p>
+    <p>Дедлайн: &nbsp;  {{ tasks.deadline }}</p>
 
     <p>
         <a href="{% url 'tph:update' tasks.pk %}">

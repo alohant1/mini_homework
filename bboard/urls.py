@@ -1,7 +1,8 @@
 from django.urls import path
 
 from bboard.views import (index, left_sidebar, right_sidebar,
-                          no_sidebar, TpDetailView, TpUpdateView, TpDeleteView)
+                          no_sidebar, TpDetailView, TpUpdateView,
+                          TpDeleteView, CreateTask)
 
 app_name = 'tph'
 
@@ -14,4 +15,5 @@ urlpatterns = [
     path('detail/<int:pk>/', TpDetailView.as_view(), name='detail'),
     path('update/<int:pk>', TpUpdateView.as_view(), name='update'),
     path('delete/<int:pk>', TpDeleteView.as_view(), name='delete'),
+    path('add/', CreateTask.as_view(), name='add'),
 ]
