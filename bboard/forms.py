@@ -20,5 +20,11 @@ TasksFormSet = modelformset_factory(
     Tasks,
     fields=('name', 'deadline'),
     can_order=True,
-    can_delete=True,
+)
+
+
+AssignFormSet = modelformset_factory(
+    Tasks,
+    fields=('name', 'given_to', 'is_complete'),
+    can_delete= True
 )

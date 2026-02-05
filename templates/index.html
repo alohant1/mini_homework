@@ -6,14 +6,16 @@
 
 			<!-- Header -->
 				{% include 'bases/header.html' %}
-			<p>Формсет на других страницах</p>
+			<p>Текущий пользователь: {{ user.username }}</p>
 			<a href="{% url 'admin:index' %}">Админка</a>
 
-			<!-- Features 1 -->
+		 	<!-- Features 1 -->
 			<div class="container" id="main">
 
 					{% include 'bases/list.html' %}
-				<a href="{% url 'tph:add' %}">Создать задачу</a>
+				<a href="{% url 'tph:add' %}">Создать задачу</a><br>
+				<a href="{% url 'tph:assign' %}">Выдать задачу</a><br>
+				{# <a href="{% url 'tph:get_tasks' %}">Получить задачу</a> #}
 
 			</div>
 			<!-- Promo -->
