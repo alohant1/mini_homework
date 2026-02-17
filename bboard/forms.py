@@ -18,7 +18,7 @@ class TasksForm(ModelForm):
 
 TasksFormSet = modelformset_factory(
     Tasks,
-    fields=('name', 'deadline'),
+    fields=('name', 'description', 'deadline'),
     can_order=True,
 )
 
