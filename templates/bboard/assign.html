@@ -9,9 +9,9 @@
 
     <form method="post">
         {% csrf_token %}
-        {{ formset.as_p }}
 
-        {% comment 'Проверка' %}
+
+
         {{ formset.management_form }}
 
         {% if formset.non_form_errors %}
@@ -55,7 +55,7 @@
             {% endfor %}
                     <hr><hr>
         {% endfor %}
-        {% endcomment %}
+
         <button type="submit">Сохранить</button>
     </form>
 {% endblock %}

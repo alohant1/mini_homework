@@ -49,13 +49,12 @@ def check_request(request):
                         task.delete()
                     else:
                         task.save()
-            return redirect('tph:index')
+            return redirect('/')
 
     else:
         return request
 
 def left_sidebar(request):
-
     formset = TasksFormSet()
     context = {'formset': formset}
     check_request(request)
